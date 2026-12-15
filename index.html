@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>THE HORLOGE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="noise"></div>
+    <div class="scanlines"></div>
+
+    <main class="container">
+
+        <!-- INTRO -->
+
+        <section id="intro" class="screen active">
+
+            <h1 class="glitch">THE HORLOGE</h1>
+
+            <p class="subtitle">TIME DOES NOT WAIT.</p>
+
+            <p class="intro-text">
+                Five observations were recorded.<br>
+                Five clocks remain unfinished.<br><br>
+                Determine what they are hiding.
+            </p>
+
+            <button id="startButton">INITIALIZE</button>
+
+        </section>
+
+
+        <!-- GAME -->
+
+        <section id="game" class="screen">
+
+            <div class="top-bar">
+                <span>HORLOGE SYSTEM</span>
+                <span id="stageCounter">STAGE 01 / 05</span>
+            </div>
+
+            <h2 id="stageTitle"></h2>
+
+            <div class="clock">
+                <div class="clock-center"></div>
+                <div id="clockTime">--:--</div>
+            </div>
+
+            <p id="stageDescription"></p>
+
+            <div class="record">
+                <div class="record-heading">RECOVERED DOCUMENT</div>
+                <p id="record"></p>
+            </div>
+
+            <!-- ANSWER DISPLAY -->
+
+            <div class="keypad-container">
+
+                <p class="keypad-label">ENTER THE OBSERVED TIME</p>
+
+                <div class="answer-display" id="answerDisplay">
+                    --:--
+                </div>
+
+                <div class="keypad">
+
+                    <button class="key" data-key="1">1</button>
+                    <button class="key" data-key="2">2</button>
+                    <button class="key" data-key="3">3</button>
+
+                    <button class="key" data-key="4">4</button>
+                    <button class="key" data-key="5">5</button>
+                    <button class="key" data-key="6">6</button>
+
+                    <button class="key" data-key="7">7</button>
+                    <button class="key" data-key="8">8</button>
+                    <button class="key" data-key="9">9</button>
+
+                    <button class="key utility" data-key="clear">C</button>
+                    <button class="key" data-key="0">0</button>
+                    <button class="key utility" data-key="delete">⌫</button>
+
+                </div>
+
+                <button id="submitButton" class="submit-button">
+                    CONFIRM TIME
+                </button>
+
+            </div>
+
+            <p id="feedback"></p>
+
+            <button id="hintButton">REQUEST HINT</button>
+
+            <p id="hint"></p>
+
+            <button id="continueButton" class="hidden">
+                NEXT OBSERVATION
+            </button>
+
+        </section>
+
+
+        <!-- ENDING -->
+
+        <section id="ending" class="screen">
+
+            <h1 class="ending-title">06:41</h1>
+
+            <p class="ending-message">
+                OBSERVATION COMPLETE.
+            </p>
+
+            <p class="ending-text">
+                The clocks have stopped.<br>
+                The room is no longer ticking.<br><br>
+                You were never supposed to find this.
+            </p>
+
+            <div class="final-message">
+                CONNECTION ESTABLISHED.
+                <br><br>
+                THE HORLOGE HAS ACKNOWLEDGED YOU.
+            </div>
+
+            <a
+                id="finalVideo"
+                href="https://youtu.be/Imd43bYYS2Y"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                CONTINUE
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
